@@ -1,0 +1,6 @@
+CompanyX, Ivan, 0, , 
+Роланс, ?ван, 0, , 
+Rolans, Ivan, 0, , 
+Rolans, Ivan, 0, , 
+Rolans,Ivan,Risko,3809687653,Zelena
+Rolans,Ivan,Risko,380975635,Zelena
